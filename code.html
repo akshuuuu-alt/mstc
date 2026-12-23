@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a2d">
+<meta name="description" content="Manish Sir Tuition Classes — supportive teaching, strong concepts and confident learning.">
+<title>Manish Sir Tuition Classes | Learn. Practice. Succeed.</title>
+<style>
+:root{--navy:#101a2d;--navy2:#1b2c49;--blue:#477bff;--cyan:#65d5e8;--ink:#172033;--muted:#667085;--paper:#f5f7fb;--white:#fff;--purple-dark:#0c0518;--purple-mid:#240b46;--purple-neon:#b84dff;--gold:#ffd166;--gold-bright:#ffe89e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(16,26,45,.96);color:#fff;backdrop-filter:blur(12px);box-shadow:0 4px 24px #08132622}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.08rem;font-weight:850;letter-spacing:.2px}.brand span{color:var(--cyan)}.links{display:flex;gap:22px;align-items:center;color:#dce5f5;font-size:.93rem}.links a:hover{color:var(--cyan)}.links a.badmashi-link{color:var(--gold);font-weight:700}.links a.badmashi-link:hover{color:#e0aaff}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;background:var(--blue);color:#fff;font-weight:750;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{background:transparent;border:1px solid #ffffff75}.menu{display:none;background:none;color:#fff;border:0;font-size:1.55rem}
+.hero{color:white;padding:94px 0 100px;background:radial-gradient(circle at 82% 18%,#345b94 0,transparent 34%),linear-gradient(120deg,var(--navy),#1c3151);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.08;margin:16px 0 20px;letter-spacing:-1.8px}.hero h1 span{color:var(--cyan)}.hero p{color:#d2dced;font-size:1.08rem;max-width:590px;margin:0 0 28px}.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-card{background:#ffffff12;border:1px solid #ffffff2b;border-radius:25px;padding:30px;box-shadow:0 25px 70px #0003;backdrop-filter:blur(10px)}.hero-card .cap{font-size:3rem}.hero-card h3{font-size:1.4rem;margin:8px 0}.hero-card p{font-size:.96rem;margin:0}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.mini{padding:14px;border-radius:14px;background:#ffffff12}.mini strong{display:block;font-size:1.3rem;color:var(--cyan)}.mini small{color:#d2dced}
+section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head .eyebrow{color:var(--blue)}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.2;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;padding:27px;border-radius:19px;border:1px solid #e8edf5;box-shadow:0 12px 35px #14213b08}.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#edf3ff;font-size:1.45rem;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#eaf1ff,#e7fbfc);border-radius:24px;min-height:310px;padding:35px;display:flex;flex-direction:column;justify-content:center}.about-panel .big{font-size:4rem}.about-panel h3{font-size:1.6rem;margin:8px 0}.about-panel p{color:#53627a;margin:0}.about-copy h2{font-size:2.35rem;line-height:1.2;margin:8px 0 18px}.about-copy p{color:var(--muted)}.checks{padding:0;list-style:none;margin:22px 0}.checks li{margin:10px 0}.checks li:before{content:"✓";color:#1caa82;font-weight:900;margin-right:10px}
+.classes{background:var(--paper)}.class-card{position:relative;overflow:hidden}.class-card .tag{display:inline-block;background:#edf3ff;color:#315ed0;border-radius:30px;padding:5px 11px;font-size:.78rem;font-weight:800;margin-bottom:13px}
+
+/* Premium Advanced Badmashi Course Section */
+.badmashi-section{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 18% 20%,rgba(168,62,255,.28) 0,transparent 42%),radial-gradient(circle at 85% 80%,rgba(255,209,102,.16) 0,transparent 40%),linear-gradient(145deg,#07030e 0%,#1a0836 52%,#0b0416 100%);border-top:1px solid rgba(184,77,255,.35);border-bottom:1px solid rgba(184,77,255,.35)}
+.floating-emojis{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.f-emoji{position:absolute;font-size:2rem;opacity:.22;filter:drop-shadow(0 0 12px rgba(184,77,255,.7));animation:floatEmoji 7s ease-in-out infinite}
+.f-emoji:nth-child(1){top:8%;left:6%;animation-delay:0s;font-size:2.4rem}
+.f-emoji:nth-child(2){top:16%;right:8%;animation-delay:1.4s;font-size:2.1rem}
+.f-emoji:nth-child(3){bottom:14%;left:9%;animation-delay:2.6s;font-size:2.3rem}
+.f-emoji:nth-child(4){bottom:20%;right:7%;animation-delay:3.8s;font-size:2.5rem}
+.f-emoji:nth-child(5){top:48%;left:4%;animation-delay:1.9s;font-size:1.8rem}
+.f-emoji:nth-child(6){top:52%;right:4%;animation-delay:4.2s;font-size:1.9rem}
+@keyframes floatEmoji{0%,100%{transform:translateY(0) rotate(-6deg) scale(1)}50%{transform:translateY(-22px) rotate(8deg) scale(1.12)}}
+.badmashi-wrap{position:relative;z-index:2}
+.badmashi-head{text-align:center;max-width:760px;margin:0 auto 46px}
+.badmashi-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:rgba(184,77,255,.16);border:1px solid rgba(255,209,102,.55);color:var(--gold);font-size:.8rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;box-shadow:0 0 20px rgba(184,77,255,.35)}
+.badmashi-head h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.15;margin:16px 0 14px;background:linear-gradient(90deg,#ffffff 0%,#e6c2ff 45%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 32px rgba(184,77,255,.35)}
+.badmashi-tagline{font-size:clamp(1.05rem,2vw,1.28rem);font-weight:750;color:var(--gold-bright);margin:0 0 12px;font-style:italic}
+.badmashi-desc{color:#d8c8ec;font-size:1.02rem;max-width:650px;margin:0 auto}
+.badmashi-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:32px;align-items:stretch}
+.benefits-box{background:rgba(255,255,255,.04);border:1px solid rgba(184,77,255,.3);border-radius:24px;padding:32px;backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 0 24px rgba(184,77,255,.08)}
+.benefits-box h3{margin:0 0 8px;font-size:1.45rem;color:var(--gold);display:flex;align-items:center;gap:10px}
+.benefits-sub{margin:0 0 22px;color:#cbb8e2;font-size:.93rem}
+.benefit-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.benefit-item{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(26,10,50,.65);border:1px solid rgba(184,77,255,.25);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.benefit-item:hover{transform:translateX(6px);border-color:var(--gold);box-shadow:0 0 20px rgba(184,77,255,.35)}
+.benefit-emoji{font-size:1.55rem;line-height:1.2;flex-shrink:0}
+.benefit-item strong{display:block;color:#fff;font-size:1rem;margin-bottom:2px}
+.benefit-item span{color:#cbb8e2;font-size:.88rem}
+.glass-pricing{position:relative;background:linear-gradient(160deg,rgba(46,16,89,.72),rgba(17,6,34,.86));border:1.5px solid rgba(255,209,102,.55);border-radius:26px;padding:34px 30px;backdrop-filter:blur(18px);box-shadow:0 24px 65px rgba(0,0,0,.6),0 0 38px rgba(184,77,255,.38);display:flex;flex-direction:column;justify-content:space-between;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.glass-pricing:hover{transform:translateY(-8px) scale(1.01);border-color:var(--gold);box-shadow:0 30px 75px rgba(0,0,0,.7),0 0 55px rgba(184,77,255,.65),0 0 24px rgba(255,209,102,.35)}
+.vip-ribbon{position:absolute;top:-14px;right:24px;background:linear-gradient(90deg,#f59e0b,var(--gold));color:#18082b;font-weight:900;font-size:.75rem;letter-spacing:1.2px;text-transform:uppercase;padding:6px 14px;border-radius:999px;box-shadow:0 6px 20px rgba(255,209,102,.45)}
+.pricing-top h3{margin:0 0 6px;font-size:1.5rem;color:#fff}
+.pricing-top p{margin:0 0 22px;color:#d2c0e8;font-size:.92rem}
+.fee-breakdown{background:rgba(9,3,20,.65);border:1px solid rgba(184,77,255,.35);border-radius:18px;padding:18px 20px;margin-bottom:24px}
+.fee-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.15);font-size:.98rem;color:#e4d7f5}
+.fee-row:last-child{border-bottom:0;padding-bottom:4px}
+.fee-total-box{margin-top:14px;padding:16px;border-radius:14px;background:linear-gradient(135deg,rgba(184,77,255,.24),rgba(255,209,102,.18));border:1px solid rgba(255,209,102,.65);text-align:center;box-shadow:inset 0 0 20px rgba(255,209,102,.15)}
+.fee-total-label{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:1.6px;color:var(--gold-bright);font-weight:800;margin-bottom:4px}
+.fee-total-amount{display:block;font-size:clamp(1.85rem,3.2vw,2.45rem);font-weight:900;color:var(--gold);letter-spacing:-.5px;text-shadow:0 0 22px rgba(255,209,102,.55)}
+.badmashi-ctas{display:grid;gap:12px}
+.btn-badmashi-primary{width:100%;padding:15px 20px;border-radius:14px;border:0;cursor:pointer;font:inherit;font-weight:850;font-size:1rem;color:#160629;background:linear-gradient(90deg,#ffd166,#ffbe3b,#ffe699);box-shadow:0 10px 28px rgba(255,209,102,.38);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn-badmashi-primary:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 14px 34px rgba(255,209,102,.55)}
+.btn-badmashi-secondary{width:100%;padding:13px 20px;border-radius:14px;border:1.5px solid rgba(184,77,255,.75);cursor:pointer;font:inherit;font-weight:750;font-size:.96rem;color:#fff;background:rgba(184,77,255,.16);box-shadow:0 0 20px rgba(184,77,255,.25);transition:transform .22s ease,background .22s ease,box-shadow .22s ease;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn-badmashi-secondary:hover{transform:translateY(-2px);background:rgba(184,77,255,.32);box-shadow:0 0 28px rgba(184,77,255,.55)}
+.respect-note{margin:14px 0 0;text-align:center;font-size:.78rem;color:#bca6d9}
+
+/* Smooth Scroll Reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+.contact{background:linear-gradient(120deg,var(--navy),#1d365a);color:#fff}.contact .section-head p{color:#cfdaea}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}.contact-info h3{font-size:1.45rem;margin-top:0}.contact-info p{color:#cfdaea}.info-line{padding:14px 0;border-bottom:1px solid #ffffff20;color:#e7edf7}.form{background:#fff;color:var(--ink);border-radius:20px;padding:27px}.form h3{margin:0 0 18px}.field{margin-bottom:14px}.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dbe2ed;border-radius:10px;font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #477bff1c}.field textarea{min-height:95px;resize:vertical}.form .btn{width:100%}.note{font-size:.78rem;color:#788397;margin:10px 0 0}
+footer{background:#0b1322;color:#aebbd0;padding:24px 0;text-align:center;font-size:.88rem}footer strong{color:#fff}
+@media(max-width:860px){.hero-grid,.about-grid,.contact-grid,.badmashi-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.hero{padding:70px 0}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#101a2d;padding:20px 4%;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+@media(max-width:540px){.cards{grid-template-columns:1fr}section{padding:60px 0}.hero h1{letter-spacing:-1px}.hero-card{padding:23px}.mini-grid{grid-template-columns:1fr 1fr}.benefits-box,.glass-pricing{padding:24px 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">MANISH SIR <span>TUITION CLASSES</span></a>
+<div class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#badmashi-course" class="badmashi-link">Badmashi Course</a><a href="#why-us">Why Choose Us</a><a href="#contact">Contact</a></div>
+<a class="nav-cta" href="#contact">Enquire Now</a><button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Build your future, one lesson at a time</div><h1>Learn Better.<br><span>Achieve More.</span></h1>
+<p>Welcome to Manish Sir Tuition Classes — a place where students strengthen their concepts, practise with purpose and grow in confidence.</p>
+<div class="actions"><a class="btn" href="#contact">Join a Class&nbsp; →</a><a class="btn btn-outline" href="#classes">Explore Classes</a></div></div>
+<div class="hero-card"><div class="cap">📚</div><h3>Your learning journey starts here</h3><p>Clear explanations, regular practice and personal attention to help every student move forward.</p>
+<div class="mini-grid"><div class="mini"><strong>1:1</strong><small>Personal guidance</small></div><div class="mini"><strong>100%</strong><small>Focus on concepts</small></div></div></div>
+</div></section>
+<section id="why-us"><div class="wrap"><div class="section-head"><div class="eyebrow">The right support matters</div><h2>A smarter way to learn</h2><p>Learning becomes easier when students get the right guidance, a clear plan and time to practise.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🎯</div><h3>Concept Clarity</h3><p>Understand the basics properly instead of simply memorising answers.</p></div>
+<div class="card"><div class="icon">🧑‍🏫</div><h3>Personal Attention</h3><p>Supportive guidance that helps students ask questions and learn at their pace.</p></div>
+<div class="card"><div class="icon">✍️</div><h3>Regular Practice</h3><p>Build confidence through practice questions, revision and doubt-solving.</p></div>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="about-panel"><div class="big">💡</div><h3>Every student can improve.</h3><p>With consistency, encouragement and the right learning approach, progress is possible.</p></div>
+<div class="about-copy"><div class="eyebrow">About the classes</div><h2>Guidance that makes learning meaningful.</h2><p>Manish Sir Tuition Classes focuses on helping students develop a strong understanding of their subjects. Lessons are designed to make difficult topics easier and encourage steady academic progress.</p>
+<ul class="checks"><li>Easy-to-understand explanations</li><li>Support with homework and doubts</li><li>Revision and exam preparation</li><li>Positive and focused learning environment</li></ul>
+<a class="btn" href="#contact">Get in Touch</a></div>
+</div></section>
+<section class="classes" id="classes"><div class="wrap"><div class="section-head"><div class="eyebrow">What students can get help with</div><h2>Learning support for every step</h2><p>Science tuition for students of Classes 9 to 12. Contact us for batch and admission details.</p></div>
+<div class="cards">
+<div class="card class-card"><span class="tag">Classes 9–10</span><h3>Science Tuition</h3><p>Build strong foundations in Science with clear explanations, examples and guided practice.</p></div>
+<div class="card class-card"><span class="tag">Classes 11–12</span><h3>Senior Science</h3><p>Concept-focused Science learning for senior school students, with support for doubts and revision.</p></div>
+<div class="card class-card"><span class="tag">Fees</span><h3>Course Fee: ₹7 crore</h3><p>For fee details and admission enquiries, contact Manish Sir.</p></div>
+</div></div></section>
+
+<section class="badmashi-section" id="badmashi-course">
+<div class="floating-emojis" aria-hidden="true">
+<span class="f-emoji">😈</span>
+<span class="f-emoji">😂</span>
+<span class="f-emoji">😎</span>
+<span class="f-emoji">👑</span>
+<span class="f-emoji">🎭</span>
+<span class="f-emoji">🔥</span>
+</div>
+<div class="wrap badmashi-wrap">
+<div class="badmashi-head reveal">
+<div class="badmashi-badge">👑 Legendary VIP Batch</div>
+<h2>😈 ADVANCED BADMASHI COURSE</h2>
+<p class="badmashi-tagline">"Science toh sab padhate hain, badmashi mein expertise sirf Manish Sir dilate hain!"</p>
+<p class="badmashi-desc">Welcome to the most legendary premium batch. Yahan attitude, comedy aur harmless masti ka alag hi level hai!</p>
+</div>
+<div class="badmashi-grid">
+<div class="benefits-box reveal">
+<h3>⚡ Legendary Course Benefits</h3>
+<p class="benefits-sub">100% harmless comedy, unshakeable confidence, aur sabke liye full respect!</p>
+<ul class="benefit-list">
+<li class="benefit-item"><span class="benefit-emoji">😂</span><div><strong>Advanced Comedy Training</strong><span>Master razor-sharp one-liners, legendary comebacks, and classroom laughter timing.</span></div></li>
+<li class="benefit-item"><span class="benefit-emoji">😎</span><div><strong>Unlimited Attitude (Terms Apply)</strong><span>Walk into every room with peak hero confidence—strictly zero arrogance allowed.</span></div></li>
+<li class="benefit-item"><span class="benefit-emoji">🤝</span><div><strong>Respect Everyone Challenge</strong><span>True badmashi starts with kindness: daily missions in helping friends and respecting elders.</span></div></li>
+<li class="benefit-item"><span class="benefit-emoji">🎭</span><div><strong>Harmless Prank Ideas</strong><span>Clean, wholesome, zero-damage masti that makes everyone smile without hurting anyone.</span></div></li>
+<li class="benefit-item"><span class="benefit-emoji">📜</span><div><strong>Official-looking Certified Badmash Certificate (just for fun)</strong><span>Gold-embossed bragging rights diploma signed by Manish Sir himself!</span></div></li>
+</ul>
+</div>
+<div class="glass-pricing reveal">
+<div class="vip-ribbon">VIP Royalty Edition</div>
+<div class="pricing-top">
+<h3>💎 Premium Fee Structure</h3>
+<p>Exclusive seat in the iconic 3:00 PM – 6:00 PM legends batch at Dhansa, Nav House.</p>
+<div class="fee-breakdown">
+<div class="fee-row"><span>Base Course Fee</span><strong>₹3,00,00,000</strong></div>
+<div class="fee-row"><span>GST (18%)</span><strong>₹54,00,000</strong></div>
+<div class="fee-total-box">
+<span class="fee-total-label">Total Legendary Investment</span>
+<span class="fee-total-amount">₹3,54,00,000</span>
+</div>
+</div>
+</div>
+<div class="badmashi-ctas">
+<button type="button" class="btn-badmashi-primary" data-badmashi-cta="Join the Badmashi Batch 😈">Join the Badmashi Batch 😈</button>
+<button type="button" class="btn-badmashi-secondary" data-badmashi-cta="Enquire for Admission">Enquire for Admission</button>
+<p class="respect-note">✨ Focused purely on harmless comedy, self-confidence & respectful behaviour.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's get started</div><h2>Contact Manish Sir Tuition Classes</h2><p>Send an enquiry to ask about subjects, fees, batches and class timings.</p></div>
+<div class="contact-grid"><div class="contact-info"><h3>We'd be happy to help.</h3><p>Share a few details and start a conversation about the right learning support.</p>
+<div class="info-line">📞 Phone / WhatsApp: <strong>9999999999</strong></div><div class="info-line">📍 Location: <strong>Dhansa, at Nav House</strong></div><div class="info-line">🕒 Timings: <strong>3:00 PM – 6:00 PM</strong></div><div class="info-line">💰 Fees: <strong>₹7 crore</strong></div>
+</div>
+<form class="form" id="enquiryForm"><h3>Student enquiry</h3>
+<div class="field"><label for="student">Student name</label><input id="student" name="student" placeholder="Enter student name" required></div>
+<div class="field"><label for="phone">Parent / Guardian phone</label><input id="phone" name="phone" type="tel" placeholder="Enter phone number" required></div>
+<div class="field"><label for="grade">Class / Grade</label><select id="grade" name="grade" required><option value="">Select class</option><option>Class 1–5</option><option>Class 6–8</option><option>Class 9–10</option><option>Class 11–12</option><option>Advanced Badmashi Course (VIP)</option><option>Other</option></select></div>
+<div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Which subject or class are you enquiring about?"></textarea></div>
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button><p class="note">Your enquiry will open in WhatsApp. Please review it before sending.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> <strong>Manish Sir Tuition Classes</strong>. All rights reserved.</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+const whatsappNumber='919999999999'; // Manish Sir's WhatsApp number, including India country code.
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+function openWhatsAppMessage(rawText){
+ if(!/^91\d{10}$/.test(whatsappNumber)){alert('Please check the WhatsApp number in the HTML file.');return;}
+ window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(rawText)}`,'_blank','noopener');
+}
+
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const data=new FormData(this);
+ const msg=`Hello, I want to enquire about Manish Sir Tuition Classes.\nStudent: ${data.get('student')}\nParent phone: ${data.get('phone')}\nClass: ${data.get('grade')}\nMessage: ${data.get('message')||'Please share details.'}`;
+ openWhatsAppMessage(msg);
+});
+
+document.querySelectorAll('[data-badmashi-cta]').forEach(btn=>{
+ btn.addEventListener('click',()=>{
+  const action=btn.getAttribute('data-badmashi-cta');
+  const msg=`Hello Manish Sir! 😈\nAction: ${action}\nI want to join the legendary *ADVANCED BADMASHI COURSE* (Total Fee: ₹3,54,00,000 incl. 18% GST).\nPlease share admission details for the 3:00 PM – 6:00 PM batch at Dhansa, Nav House!`;
+  openWhatsAppMessage(msg);
+ });
+});
+
+const revealEls=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+   }
+  });
+ },{threshold:0.15});
+ revealEls.forEach(el=>observer.observe(el));
+}else{
+ revealEls.forEach(el=>el.classList.add('visible'));
+}
+</script>
+</body></html>
